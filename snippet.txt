@@ -1,0 +1,20 @@
+<model-viewer src="finish animation.glb" ar ar-modes="scene-viewer webxr quick-look" camera-controls tone-mapping="neutral" poster="poster.png" shadow-intensity="1.03" camera-orbit="-40.92deg 79.44deg 73.94m" field-of-view="30deg" min-camera-orbit="auto auto 72.38m" min-field-of-view="16.59deg">
+    <button class="Hotspot" slot="hotspot-199" data-surface="1 0 105 106 107 1.433 35.051 -35.484" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Condiment shelf</div>
+    </button><button class="Hotspot" slot="hotspot-200" data-surface="1 0 63 64 65 0.800 0.543 -0.343" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Slot</div>
+    </button><button class="Hotspot" slot="hotspot-223" data-surface="3 0 540 541 542 0.691 0.347 -0.038" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Utensil holder</div>
+    </button><button class="Hotspot" slot="hotspot-273" data-surface="2 0 3747 3748 3749 0.240 -4.597 5.357" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Outer Base</div>
+    </button>
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+    </div>
+</model-viewer>
